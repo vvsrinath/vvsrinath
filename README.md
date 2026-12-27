@@ -1,49 +1,94 @@
-Research Focus & Engineering Philosophy
+<div align="center">
 
-I build verifiable, local-first research software and zero-cloud operational systems. Rather than treating software engineering, mechanical systems, and computational science as separate silos, my work focuses on translating theoretical models into auditable, production-grade tools.
-• Current Focus: Architecting KARE ULM, an offline, LAN-only university laboratory monitoring and management system, alongside SciVeyra, a local-first workspace for scientific discovery and integrity verification.
-• Open-Source Scientific Computing: Contributing to upstream simulation and cheminformatics ecosystems, including MDAnalysis (real-time molecular dynamics streaming dashboards) and RDKit (bond-order inference benchmarking).
-• Availability: Open to R&D Engineering Internships, Scientific Computing Collaborations, and Applied Research Opportunities.
+<img
+  src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:164E63&height=210&section=header&text=Srinath%20V%20V&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Scientific%20Computing%20%7C%20Local-First%20Systems%20%7C%20Applied%20R%26D&descSize=16&descAlignY=65"
+  width="100%"
+  alt="Srinath V V — Scientific Computing, Local-First Systems and Applied R&D"
+/>
 
-Selected Systems & Research Work
+<a href="https://github.com/vvsrinath">
+  <img src="https://img.shields.io/github/followers/vvsrinath?style=flat-square&logo=github&label=Follow&color=164E63" alt="GitHub followers" />
+</a>
+<a href="https://www.linkedin.com/in/srinath-v-a26b372b7/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<img src="https://img.shields.io/badge/Open%20to-R%26D%20Internships-0F766E?style=flat-square" alt="Open to R&D internships" />
 
+</div>
 
-System / Project	Domain & Architecture	Impact & Status	Links
-SciVeyra
-	Local-First Research Workspace (TypeScript)	Unified environment for scientific discovery, data analysis, figure generation, and integrity verification without cloud lock-in.	Repository · Portfolio
-KARE ULM System
-	Offline Institutional Infrastructure (Python, FastAPI, React, SQLite, PySide6)	LAN-only laboratory monitoring and semester lifecycle management deployed for KARE University labs with role-based access control.	Repository
-ENG2MAT
-	Scientific Code Synthesis & Validation (NLP, Browser Runtime)	Converts plain-English mathematical formulations into validated, executable MATLAB code with offline computation and visualization.	Live Tool
-VEYLORA
-	Edge Computing & Connected Vehicles (TypeScript, Mathematical Modelling)	Predictive velocity trajectory optimization framework combining telematics and calculus-led modelling to reduce fuel consumption.	Repository
-Fresh Coders 2.0
-	Proctored Assessment Infrastructure (React, TypeScript)	Timed, fullscreen-locked examination platform with live staff telemetry and server-side auto-grading built for 200+ students.	Repository
-FactoryOS AI
-	Privacy-First Industrial Intelligence (TypeScript, Edge Analytics)	Browser-based operational analytics engine transforming factory telemetry into actionable insights with zero cloud dependency.	Repository
-Lignin Bio-Additive
-	Bioenergy & Experimental Combustion (Chemistry, IC Engines)	Extraction and experimental evaluation of waste-derived lignin as a performance-enhancing bio-additive for diesel engines.	Repository
+## About me
 
+I’m a mechanical engineering student and independent builder working at the intersection of **scientific computing, mechanical systems, and research software**.
 
-Open-Source Scientific Contributions
+I turn mathematical models and research workflows into tools that can run locally, be inspected, and be reproduced. My work spans scientific code generation, offline institutional infrastructure, industrial analytics, and experimental bioenergy research.
 
-• MDAnalysis (mdadash): Developing a streaming analytics dashboard for monitoring live molecular dynamics simulations.
-• RDKitConverter Benchmark: Benchmarking chemical bond-order and formal charge inference pipelines.
-• Apollo3 / JBrowse 2: Contributing to genomic annotation server and client plugin infrastructure.
+I’m currently developing **SciVeyra**, a local-first research workspace, and **KARE ULM**, a LAN-only university laboratory management system.
 
-Recognition & Honors
+## Selected systems & research
 
-• Top 50 Selection — REGen Pavilion Challenge (2026): Recognized for interdisciplinary bioenergy research on lignin extraction and utilization in compression ignition engines.
-• Competition Winner — HackFusion 2026 (Euphoria, KARE): Awarded for BlockSense, a decentralized coordination and trust protocol prototype.
+| Project | What it does | Architecture |
+|---|---|---|
+| [SciVeyra](REPOSITORY_URL) | Local-first workspace for data analysis, scientific figures, and research integrity verification. | TypeScript |
+| [KARE ULM](https://github.com/vvsrinath/KARE-ULM-System) | Offline lab monitoring, role-based access, and semester lifecycle management. | Python, FastAPI, React, SQLite, PySide6 |
+| [ENG2MAT](REPOSITORY_URL) | Converts plain-English mathematical formulations into executable MATLAB code with validation and visualization. | NLP, browser runtime |
+| [VEYLORA](REPOSITORY_URL) | Models predictive vehicle velocity trajectories for fuel-consumption optimization. | TypeScript, mathematical modelling |
+| [Fresh Coders 2.0](REPOSITORY_URL) | Timed assessment platform with staff monitoring and server-side grading. | React, TypeScript |
+| [FactoryOS AI](https://github.com/vvsrinath/Factory-OS-AI-Version-0.01) | Browser-based industrial telemetry and operational analytics without cloud dependency. | TypeScript, edge analytics |
+| [Lignin Bio-Additive](REPOSITORY_URL) | Investigates waste-derived lignin as a bio-additive for compression ignition engines. | Bioenergy, experimental combustion |
 
-Technical Architecture & Stack
+## Open-source scientific computing
 
-text
-Languages & Systems      Python · TypeScript · JavaScript · C · C++ · Bash · Rust (Exploring)
-Backend & Desktop        FastAPI · Node.js · Express · Flask · PySide6 · SQLite · REST APIs
-Frontend & Web           React · Next.js · HTML5 · CSS3 · Offline-First / Local-First Web Apps
-Scientific & AI/ML       PyTorch · TensorFlow · OpenCV · FastAI · MDAnalysis · MATLAB · CAD / Fusion 360
-Infrastructure & Ops     Docker · AWS · Linux · Cloudflare · Supabase · Firebase · Git & GitHub
-Use code with caution.
+- **MDAnalysis — mdadash:** Developing a streaming analytics dashboard for live molecular dynamics simulations.
+- **RDKitConverter Benchmark:** Benchmarking chemical bond-order and formal-charge inference pipelines.
+- **Apollo3 / JBrowse 2:** Contributing to genomic annotation server and client plugin infrastructure.
 
-GitHub Activity
+## Recognition
+
+- **Top 50 — REGen Pavilion Challenge, 2026:** Selected for interdisciplinary research on lignin extraction and its use in compression ignition engines.
+- **HackFusion 2026 — Euphoria, KARE:** Recognized for the BlockSense prototype.
+
+## Technical toolkit
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,typescript,js,c,cpp,bash,rust&theme=dark" alt="Python, TypeScript, JavaScript, C, C++, Bash, Rust" />
+
+**Application architecture**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,flask,sqlite,html,css&theme=dark" alt="React, Next.js, Node.js, Express, Flask, SQLite, HTML, CSS" />
+
+**Scientific computing & infrastructure**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,docker,linux,aws,git,github&theme=dark" alt="PyTorch, TensorFlow, Docker, Linux, AWS, Git, GitHub" />
+
+MATLAB · OpenCV · MDAnalysis · RDKit · FastAPI · PySide6 · Fusion 360
+
+## GitHub activity
+
+<div align="center">
+
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=vvsrinath&theme=github-compact&hide_border=true"
+  width="100%"
+  alt="GitHub contribution activity graph"
+/>
+
+</div>
+
+## Research & collaboration
+
+I’m open to **R&D engineering internships, scientific computing collaborations, and applied research opportunities**.
+
+Particular interests: local-first research infrastructure, computational materials science, molecular simulation, and verifiable engineering software.
+
+<div align="center">
+
+[GitHub](https://github.com/vvsrinath) · [LinkedIn](https://www.linkedin.com/in/srinath-v-a26b372b7/)
+
+<img
+  src="https://capsule-render.vercel.app/api?type=rect&color=0:164E63,100:0F172A&height=12&section=footer"
+  width="100%"
+  alt=""
+/>
+
+</div>
